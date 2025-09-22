@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Modal Foto Fullscreen -->
+<div id="photo-modal" class="modal">
+  <span class="close" onclick="closeModal()">&times;</span>
+  <img class="modal-content" id="modal-img">
+  <div id="caption"></div>
+</div>
+
+  <!-- Progress Bar -->
+  <div class="progress-container">
+    <div class="progress-bar" id="progress-bar"></div>
+  </div>
+
+  <div class="container">
+    <!-- Pertanyaan -->
+    <div id="question-container">
+      <div id="question-counter">1 / 4</div>
+      <h2 id="question">Hai Nopal, mau denger sesuatu yang biasa aja atau yang lebay maksimal 3000%?💅🪄</h2>
+      <div class="options" id="options">
+        <button onclick="nextQuestion(0)">b aja</button>
+        <button onclick="nextQuestion(1)">ZUPERRR DUPER LEBAY DONG</button>
+      </div>
+    </div>
+
+    <!-- Halaman Ucapan -->
+    <div id="birthday-message" class="hidden">
+      <h1>HAPPY 20 BIRTHDAY NOPNOP🐐‼️</h1>
+      
+      <div class="love-letter">
+        <!-- <p><strong>Untuk Imell,</strong></p> -->
+        <p>wow uda kepala dua aja nieh bukan teenager lagi deh, ga nyangka uda kenal nopal dari masi umur belasan, eh sekarang udah puluhan aja terharu banget si ya kan terharu kan ya ga iya lah🥹🤏</p>
+        <p>Sehat selalu ya, bahagia selalu, senyum selalu, selalu dilindungi Allah dijauhkan dari orang jahat🙏🌸</p>
+        <p>Semoga juga kita bisa cepet main bareng lagi keliling jakarta, makan sushi, minum matcha, naik gunung, lari bareng JANGAN WACANA YH🫵</p>
+        <p>Happy 20, Nopal — Semoga setiap harinya di umur ini bikin kamu makin keren menyala wowowow🫶🏼</p>
+        <!-- <p><em>From ur honey sweety pie,</em><br><strong>ChanChut ❤️</strong></p> -->
+      </div>
+      <div>
+        <h2>okeh sedikit throwback pertama kali kenal sama momen dikit yang gemes yh</h2>
+      </div>
+      <!-- Memory Book -->
+      <div class="memory-book">
+        <div class="memory-page" onclick="showMemory(0)">
+          <!-- <span class="memory-emoji">📸</span> -->
+          <h3>apis tiba tiba mau ngenalin??</h3>
+          <img src="img/kenangan1.jpg" alt="super random…
+          terus tadinya dia mau ngajakin ketemuan pas kamu ke jakarta itu cuma gajadi…terus akhirnya kita pertama kali callan itu aku ngerasa kea kamu ga excited mau kenal aku loh soalnya mau cepet cepet end call kasih hpnya ke apis terus ga ngajak mutualan????? eh ternyata tiba tiba follow terus lanjut ngobrol terus two days later callan ngobrol sampe malem… jujur seneng banget pas diajak call waktu itu soalnya males ngetik dan kelamaan hehe
+          " class="memory-photo" onclick="openModal(this)">
+          <p>────୨ৎ────</p>
+        </div>
+      
+        <div class="memory-page" onclick="showMemory(1)">
+          <!-- <span class="memory-emoji">💕</span> -->
+          <h3>SELESAI CUTI BROKK🤏🤏</h3>
+          <img src="img/kenangan2.jpg" alt="jujur ini gemes si makanya sampe ku ss kea kirain tuh ya bakal biasa aja kok lebay banget sampe bilang jangan ninggalin emangnya gw bakal ganti nomor menghilang… terus kupikir ya udah ga bakal mikirin juga gimana yh baru kenal seminggu doang ketemu juga gapernah eh ternyata kok sepi ya gaada yang ngecall???🙄🙄 kaget loh kok orang secuek aku bisa kangenin orang ga nyata🐒" class="memory-photo" onclick="openModal(this)">
+          <p>˙⋆✮</p>
+        </div>
+      
+        <div class="memory-page" onclick="showMemory(2)">
+          <!-- <span class="memory-emoji">😱</span> -->
+          <h3>first meet banget nieh</h3>
+          <img src="img/kenangan3.jpg" alt="ga menyangka bisa ketemuan, kirain nopal cuma cerita rakyat aja gaada di dunia nyata ASLIKK INI FIRST MEET TERDADAKAN!! udah hujan deres, banjir, kamu ngabarin kalo bisa ketemunya mepet, apis juga ngajakin tiba tiba soalnya dia besok lagi uda gabisa nganter (btw ini terakhir kalinya aku naik mobil apis REST IN PIZ mobil apis😔 al fatihah) terus jadi gabisa bawain apa apa??? padahal niatnya ketemu pertama mau bawa sate atau donat atau minuman gitu… yauda pokoknya first impression ku ke kamu WANGI BGT BGT ya oke lah ketemu 1,5 jam itu walau agak awkward hehe" class="memory-photo" onclick="openModal(this)">
+          <p>ꫂ❁</p>
+        </div>
+      
+        <div class="memory-page" onclick="showMemory(3)">
+          <!-- <span class="memory-emoji">😭</span> -->
+          <h3>SECOND MEET DAN LAST MEET HIKSROT</h3>
+          <img src="img/kenangan4.jpg" alt="akhirnya ga wacana loh photobooth ini sumpah sumpah sumpah gemes banget loh hasil fotonya suka💌💌 sedih si mainnya  sangat singkat, berkelahi sama macet dan apel… sorry ya aku sempet bete pas nunggu di hotel soalnya tiba tiba gabisa dihubungin🤏 ayo main kesini lagi aku ajak ke bintaro keliling makan kambing🐐😘" class="memory-photo" onclick="openModal(this)">
+          <p>ᯓ★</p>
+        </div>
+      </div>
+      
+
+      <!-- Interactive Buttons -->
+      <button class="heart-button" onclick="showLove()">Sending Love 💌</button>
+      
+      <br><br>
+      <!-- <button class="heart-button" onclick="replay()">Mulai Lagi Dong 😍</button> -->
+    </div>
+  </div>
+
+  <!-- Canvas untuk efek -->
+  <canvas id="effects-canvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
